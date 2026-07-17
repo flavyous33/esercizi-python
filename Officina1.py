@@ -269,6 +269,7 @@ class Officina:
 	__uuid:uuid.UUID
 	__nome:str
 	__indirizzo:Indirizzo
+	__telefono:Telefono
 
 	__obj_by_uuid:dict[uuid.UUID,Officina] = dict()
 
