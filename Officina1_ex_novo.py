@@ -805,11 +805,6 @@ def ui():
 
 #main
 def main():
-	naz1=Nazione("Italia","bho")
-	c1=Citta("Roma",naz1)
-	print(naz1.citta_naz())
-	p1=Persona(CodiceFiscale("SLVFVN00R29H501J"),"Flaviano","Salvucci",Indirizzo("Via delle quote","15"),c1,Telefono("3662293122"),False,True,False,None)
-	print(c1.citta_pers())
 	
 
 if __name__ == "__main__":
